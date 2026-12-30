@@ -82,7 +82,7 @@ Requirements: Python 3.11+, Node.js 22.13+, pnpm, and internet access to officia
 pnpm install --frozen-lockfile
 python scripts/fetch_official_data.py
 python scripts/build_vintages.py
-python calibration/build_frozen_sample.py
+python calibration/build_frozen_sample.py --historical
 python calibration/estimate_parameters.py
 python r10/run_r10_evaluation.py
 python r11/run_uncertainty_repair.py
@@ -98,7 +98,7 @@ Raw official observations and reconstructed calibration data are retrieved local
 
 See `docs/CLEAN_CLONE_REPRODUCTION.md`, `docs/DATA_LICENSING.md`, `METHODOLOGY.md`, `MODEL_SPECIFICATION.md`, and `LIMITATIONS.md`.
 
-Fast continuous integration runs 80 fixture-backed Python tests, 10 browser/TypeScript parity tests, and the production build without calling official APIs. Four frozen-sample tests require the ignored reconstructed official-data file; those run as part of the full 84-test reconstruction workflow documented in [`docs/CLEAN_CLONE_REPRODUCTION.md`](docs/CLEAN_CLONE_REPRODUCTION.md).
+Fast continuous integration runs fixture-backed Python tests, 10 browser/TypeScript parity tests, and the production build without calling official APIs. A separate frozen-reproduction job retrieves exact official source data and runs the complete Python suite, including all four original frozen-sample tests. See [`docs/CLEAN_CLONE_REPRODUCTION.md`](docs/CLEAN_CLONE_REPRODUCTION.md).
 
 ## Installation
 
