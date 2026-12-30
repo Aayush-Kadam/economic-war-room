@@ -45,3 +45,5 @@ next-env.d.ts
 /calibration/frozen/raw/
 /calibration/frozen/*.csv
 /data/generated/
+
+/calibration/frozen/candidates/
